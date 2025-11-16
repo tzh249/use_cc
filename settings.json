@@ -1,0 +1,13 @@
+{
+    // "proxy": "http://127.0.0.1:7890",
+    // "http_proxy": "http://127.0.0.1:7890",
+    // "https_proxy": "http://127.0.0.1:7890",
+    "env": {
+        "HTTP_PROXY": "http://127.0.0.1:7890",
+        "HTTPS_PROXY": "http://127.0.0.1:7890",
+        "ANTHROPIC_AUTH_TOKEN": "Your Token",
+        "ANTHROPIC_BASE_URL": "https://claude.ai",
+        "API_TIMEOUT_MS": "3000000",
+        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
+    }
+}
